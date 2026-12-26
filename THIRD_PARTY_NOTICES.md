@@ -9,7 +9,8 @@
 依赖通过 Python 包管理器安装，具体版本由 `requirements.txt` 约束。各组件分别遵循其上游许可证。
 
 - PySide6 Essentials 与 Qt
-- NodeGraphQt 和 Qt.py
+- [NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt)，由 Johnny Chan 及贡献者维护，提供节点图界面，采用 MIT 许可证。
+- Qt.py
 - OpenCV、NumPy、MSS
 - PyAutoGUI、Pyperclip、pynput
 - tzdata、setuptools
