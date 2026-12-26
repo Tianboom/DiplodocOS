@@ -50,7 +50,15 @@ DiplodocOS 是一个面向 Windows 的可视化桌面自动化工具。你可以
 
 ## 快速开始
 
-需要 Windows 10/11，建议使用 Python 3.12。在 PowerShell 中执行。
+### 下载运行
+
+适用于 Windows 10/11。从 [最新 Release](https://github.com/Tianboom/DiplodocOS/releases/latest) 下载 `DiplodocOS_portable.exe`，放在有写入权限的文件夹中双击运行。
+
+首次运行会在 exe 同目录创建 `data/` 和 `logs/`。迁移已有配置时，请先备份再复制原来的 `data/` 文件夹。
+
+### 从源码运行
+
+建议使用 Python 3.12。在 PowerShell 中执行。
 
 ```powershell
 git clone https://github.com/Tianboom/DiplodocOS.git
@@ -60,7 +68,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe main.py
 ```
 
-如需生成 Windows exe，请按 [开发与打包指南](docs/开发指南.md) 操作。
+如需自行生成 Windows exe，请按 [开发与打包指南](docs/开发指南.md) 操作。
 
 
 ## 常见问题
